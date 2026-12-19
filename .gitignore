@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Jupyter & KerasTuner artifacts
+.ipynb_checkpoints/
+kt_dir*/
+tuner_dir*/
+
+# Raw biomedical datasets & large recordings (excluded from Git)
+data/raw/
+*.mat
+*.edf
+*.gdf
+*.bdf
+*.fif
+*.csv
+*.txt
+!data/channel_maps/*.txt
+!requirements.txt
+
+# Local session exports & temporary logs
+sessions/
+exports/
+outputs/
+*.log
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
